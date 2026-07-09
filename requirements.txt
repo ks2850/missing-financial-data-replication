@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+statsmodels
+cvxpy
+numba
+joblib
+tqdm
+pyarrow
+wrds
+jupyter
+shutup

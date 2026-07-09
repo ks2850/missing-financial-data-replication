@@ -1,0 +1,12 @@
+# Data (proprietary — never commit)
+data/
+*.npz
+*.parquet
+*.pkl
+*.csv
+
+# OS / editor artifacts
+.DS_Store
+.Rhistory
+.ipynb_checkpoints/
+__pycache__/
